@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmar Pago</title>
+    <link rel="stylesheet" href="css/confirmar-pago.css">
+</head>
+
+<body>
+    <div class="pago-container">
+        <h2>💳 Confirmar Pago Móvil</h2>
+
+        <div class="info-pago">
+            <h3>Datos para Transferencia</h3>
+            <p><strong>Banco:</strong> Venezuela</p>
+            <p><strong>Teléfono:</strong> 0412-5554963</p>
+            <p><strong>Cédula:</strong> V-31946402</p>
+            <p><strong>Monto a pagar:</strong> <span id="monto">Bs. 0.00</span></p>
+        </div>
+
+        <h3>Resumen de Compra</h3>
+        <div id="resumen-productos"></div>
+
+        <form id="formPago">
+            <div class="form-group">
+                <label for="referencia">Número de Referencia Bancaria:</label>
+                <input type="text" id="referencia" name="referencia" required placeholder="Ingrese el número de referencia de su transferencia" maxlength="20">
+            </div>
+            <button type="submit" class="btn-confirmar">✓ Confirmar Pago</button>
+        </form>
+
+        <a href="catalogo.html" class="btn-volver">← Volver al Catálogo</a>
+    </div>
+
+    <script src="js/confirmar-pago.js"></script>
+</body>
+
+</html>

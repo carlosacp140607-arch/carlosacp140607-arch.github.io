@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito</title>
+    <link rel="stylesheet" href="css/carrito.css">
+</head>
+
+<body>
+    <h1>Carrito</h1>
+    <div id="detalle"></div>
+
+    <!-- Sección cupón de descuento -->
+    <div class="cupon-section" id="cupon-section" style="display:none;">
+        <h3>¿Tienes un código de descuento?</h3>
+        <div class="cupon-fila">
+            <input type="text" id="cupon-input" placeholder="Ingresa tu código" maxlength="20">
+            <button class="btn-aplicar-cupon" onclick="aplicarCupon()">Aplicar</button>
+            <button class="btn-quitar-cupon" id="btn-quitar" style="display:none;" onclick="quitarCupon()">✕</button>
+        </div>
+        <div id="cupon-msg"></div>
+    </div>
+
+    <div class="total-box" id="total-box" style="display:none;">
+        <div id="total-display"></div>
+    </div>
+
+    <div class="acciones">
+        <a href="catalogo.html">Agregar otro producto</a>
+        <a href="#" class="finalizar" id="terminar">Terminar compra</a>
+        <a href="#" class="limpiar" id="vaciar">Vaciar factura</a>
+    </div>
+
+    <script src="js/carrito.js"></script>
+</body>
+
+</html>

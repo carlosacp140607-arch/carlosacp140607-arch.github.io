@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Administrador</title>
+    <link rel="stylesheet" href="css/administrador.css">
+
+</head>
+
+<body>
+    <div class="admin-container">
+        <div class="header">
+            <h1>Panel de Administrador</h1>
+            <a href="login.html" class="cerrar-btn">Cerrar Sesion</a>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="mostrarTab('productos')">Gestionar Productos</button>
+            <button class="tab-btn" onclick="mostrarTab('ventas')">Ventas</button>
+            <button class="tab-btn" onclick="mostrarTab('usuarios')">Usuarios</button>
+            <button class="tab-btn" onclick="mostrarTab('lealtad')">Programa de Lealtad</button>
+        </div>
+
+        <div id="tab-productos" class="tab-content active">
+            <div class="form-agregar">
+                <h3>Agregar Nuevo Producto</h3>
+                <div class="form-group">
+                    <label>Nombre del producto:</label>
+                    <input type="text" id="nombre-producto" placeholder="Ej: Hamburguesa Especial">
+                </div>
+                <div class="form-group">
+                    <label>Descripcion:</label>
+                    <input type="text" id="descripcion-producto" placeholder="Ej: Hamburguesa con queso">
+                </div>
+                <div class="form-group">
+                    <label>Precio ($):</label>
+                    <input type="number" id="precio-producto" placeholder="Ej: 150" step="0.01">
+                </div>
+                <div class="form-group">
+                    <label>Nombre de imagen:</label>
+                    <input type="text" id="imagen-producto" placeholder="Ej: hamburguesa.jpg">
+                </div>
+                <button class="btn-agregar" onclick="agregarProducto()">Agregar Producto</button>
+            </div>
+
+            <h2 style="margin-top: 30px; color:#f9f9f9">Lista de Productos</h2>
+            <div id="lista-productos"></div>
+        </div>
+
+        <div id="tab-ventas" class="tab-content">
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total de Compras</h3>
+                    <div class="numero" id="total-compras">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Ingresos Totales</h3>
+                    <div class="numero" id="ingresos-totales">Bs. 0</div>
+                </div>
+            </div>
+
+            <h2 style="color:#f9f9f9" >Historial de Todas las Compras</h2> 
+            <div id="historial"></div>
+        </div>
+
+        <div id="tab-usuarios" class="tab-content">
+            <h2 style="color:#f9f9f9">Usuarios Registrados</h2>
+            <div id="lista-usuarios"></div>
+        </div>
+
+        <!-- TAB LEALTAD -->
+        <div id="tab-lealtad" class="tab-content">
+            <h2 style="color:#f9f9f9">Configuración del Programa de Lealtad</h2>
+
+            <!-- Puntos por dólar -->
+            <div class="form-agregar" style="margin-bottom:24px;">
+                <h3>Puntos por cada Bs. 1 gastado</h3>
+                <div class="form-group">
+                    <label>Puntos por bolívar:</label>
+                    <input type="number" id="lealtad-pxd" min="0.1" step="0.1" placeholder="Ej: 1">
+                </div>
+                <button class="btn-agregar" onclick="guardarPuntosPorDolar()">Guardar</button>
+            </div>
+
+            <!-- Lista de promociones -->
+            <h3 style="color:#f9f9f9">Promociones Canjeables</h3>
+            <div class="form-agregar" style="max-width:600px; margin-bottom:18px;">
+                <h3 id="titulo-form-promo">Agregar Promoción</h3>
+                <input type="hidden" id="promo-edit-index" value="-1">
+                <div class="form-group">
+                    <label>ID único (sin espacios):</label>
+                    <input type="text" id="promo-id" placeholder="Ej: promo_helado">
+                </div>
+                <div class="form-group">
+                    <label>Nombre:</label>
+                    <input type="text" id="promo-nombre" placeholder="Ej: Helado GRATIS">
+                </div>
+                <div class="form-group">
+                    <label>Descripción:</label>
+                    <input type="text" id="promo-descripcion" placeholder="Descripción breve">
+                </div>
+                <div class="form-group">
+                    <label>Nombre de imagen (archivo en la misma carpeta):</label>
+                    <input type="text" id="promo-imagen" placeholder="Ej: Helados.jpg">
+                </div>
+                <div class="form-group">
+                    <label>Puntos requeridos:</label>
+                    <input type="number" id="promo-puntos" min="1" placeholder="Ej: 150">
+                </div>
+                <div class="form-group">
+                    <label>Descuento (texto descriptivo):</label>
+                    <input type="text" id="promo-descuento" placeholder="Ej: 100% en Helado">
+                </div>
+                <div class="form-group">
+                    <label>Tipo:</label>
+                    <select id="promo-tipo" style="width:100%;padding:8px;border:1px solid #ddd;border-radius:4px;">
+                        <option value="producto_gratis">Producto gratis</option>
+                        <option value="porcentaje">Descuento porcentaje</option>
+                        <option value="producto_promo">Promoción producto</option>
+                    </select>
+                </div>
+                <button class="btn-agregar" onclick="guardarPromocion()">Guardar Promoción</button>
+                <button class="btn-eliminar" style="margin-left:10px;" onclick="cancelarEdicion()">Cancelar</button>
+            </div>
+
+            <div id="lista-promociones"></div>
+        </div>
+    </div>
+
+    <script src="js/administrador.js"></script>
+</body>
+
+</html>

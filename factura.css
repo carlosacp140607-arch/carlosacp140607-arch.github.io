@@ -1,0 +1,185 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-image: url('../imagenes/logo_cafetin.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.factura-container {
+    max-width: 800px;
+    margin: auto;
+    background: #fff;
+    padding: 28px 32px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.encabezado {
+    text-align: center;
+    border-bottom: 3px solid #2196f3;
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+}
+
+.encabezado h1 {
+    margin: 0 0 4px;
+    color: #1565c0;
+    font-size: 2em;
+}
+
+.encabezado p {
+    margin: 0;
+    color: #777;
+    font-size: 0.9em;
+}
+
+h3 {
+    color: #1565c0;
+    border-bottom: 2px solid #e3f2fd;
+    padding-bottom: 6px;
+    margin-top: 24px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #2196f3;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.fila-total td {
+    font-weight: bold;
+    font-size: 1.05em;
+    color: #2e7d32;
+    background: #e8f5e9;
+}
+
+.datos-pago {
+    background-color: #e3f2fd;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-top: 8px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 24px;
+}
+
+.dato label {
+    font-weight: bold;
+    color: #555;
+    font-size: 0.85em;
+    display: block;
+}
+
+.dato span {
+    color: #222;
+    font-size: 0.97em;
+}
+
+
+/* Puntos ganados */
+
+.puntos-banner {
+    background: linear-gradient( #198bd2);
+    color: #fff;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.puntos-banner .pts-num {
+    font-size: 2.4em;
+    font-weight: bold;
+    color: #ffe082;
+    line-height: 1;
+}
+
+.puntos-banner .pts-texto h4 {
+    margin: 0 0 4px;
+    font-size: 1em;
+}
+
+.puntos-banner .pts-texto p {
+    margin: 0;
+    font-size: 0.82em;
+    opacity: 0.85;
+}
+
+
+/* Estado */
+
+.estado-badge {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.82em;
+}
+
+.botones {
+    margin-top: 28px;
+    text-align: center;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.botones a,
+.botones button {
+    display: inline-block;
+    padding: 11px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 0.95em;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-volver {
+    background-color: #f35151;
+}
+
+.btn-imprimir {
+    background-color: #2196f3;
+}
+
+.btn-lealtad {
+    background-color: #7b1fa2;
+}
+
+.mensaje-vacio {
+    text-align: center;
+    color: #777;
+    padding: 30px;
+}
+
+@media print {
+    body {
+        background: none;
+    }
+    .botones {
+        display: none;
+    }
+}

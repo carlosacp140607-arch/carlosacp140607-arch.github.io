@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Factura</title>
+    <link rel="stylesheet" href="css/factura.css">
+
+</head>
+
+<body>
+    <div class="factura-container">
+        <div class="encabezado">
+            <h1>Cafetín Central</h1>
+            <p>Comprobante de Pago Móvil</p>
+        </div>
+
+        <h3>Detalle de Productos</h3>
+        <div id="detalle-productos"></div>
+
+        <h3>Datos del Pago Móvil</h3>
+        <div class="datos-pago" id="datos-pago">
+            <div class="dato"><label>Banco:</label><span id="banco">Venezuela</span></div>
+            <div class="dato"><label>Teléfono:</label><span id="telefono">0412-5554963</span></div>
+            <div class="dato"><label>Cédula:</label><span id="cedula">V-31946402</span></div>
+            <div class="dato"><label>N° Referencia:</label><span id="referencia">-</span></div>
+            <div class="dato"><label>Fecha:</label><span id="fecha">-</span></div>
+            <div class="dato"><label>Estado:</label><span class="estado-badge">Pendiente de verificación</span></div>
+        </div>
+
+        <div id="puntos-seccion"></div>
+
+        <div class="botones">
+            <a href="catalogo.html" class="btn-volver">← Volver al Catálogo</a>
+            <a href="lealtad.html" class="btn-lealtad">⭐ Ver mis Puntos</a>
+            <button class="btn-imprimir" onclick="window.print()">🖨️ Imprimir Factura</button>
+        </div>
+    </div>
+
+    <script src="js/factura.js"></script>
+</body>
+
+</html>

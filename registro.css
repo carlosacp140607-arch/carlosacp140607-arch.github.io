@@ -1,0 +1,80 @@
+body {
+    background: linear-gradient( #f6f6f6);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    background-image: url('../imagenes/logo_cafetin.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.registro-container {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(66, 66, 66, 0.18);
+    max-width: 350px;
+    width: 100%;
+}
+
+.registro-container h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #000000;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #333;
+    font-size: 1rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #8e8f8f;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #4d4d4d;
+    outline: none;
+}
+
+.btn-registro {
+    width: 100%;
+    padding: 0.8rem;
+    background: linear-gradient( #474848);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-registro:hover {
+    background: linear-gradient(#419ada);
+}
+
+.login-link {
+    display: block;
+    text-align: center;
+    margin-top: 1rem;
+    color: #343434;
+    text-decoration: none;
+    font-size: 0.95rem;
+}

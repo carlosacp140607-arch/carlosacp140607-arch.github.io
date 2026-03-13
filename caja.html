@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Caja - Cafetín</title>
+    <link rel="stylesheet" href="css/caja.css">
+
+</head>
+
+<body>
+    <div class="caja-container">
+        <div class="header">
+            <h1>Caja - CaféTín</h1>
+            <div>
+                <button class="actualizar-btn" onclick="cargarCompras()">Actualizar</button>
+                <a href="login.html" class="cerrar-btn">Cerrar Sesión</a>
+            </div>
+        </div>
+
+        <div class="filtros">
+            <label>Filtrar por estado:</label>
+            <select id="filtro-estado" onchange="cargarCompras()">
+                <option value="todos">Todos</option>
+                <option value="pendiente">Pendiente</option>
+                <option value="aprobado">Aprobado</option>
+                <option value="rechazado">Rechazado</option>
+            </select>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total de Compras Hoy</h3>
+                <div class="numero" id="total-hoy">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Ingresos de Hoy</h3>
+                <div class="numero" id="ingresos-hoy">Bs. 0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Compras Pendientes</h3>
+                <div class="numero" id="pendientes">0</div>
+            </div>
+        </div>
+
+        <h2 style="color: aliceblue;">Lista de Compras</h2>
+        <div id="lista-compras"></div>
+    </div>
+
+    <script src="js/caja.js"></script>
+</body>
+
+</html>

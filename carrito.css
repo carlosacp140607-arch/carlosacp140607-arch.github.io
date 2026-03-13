@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-image: url('../imagenes/logo_cafetin.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fffcfc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+th,
+td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background: #f0f0f0;
+}
+
+.acciones {
+    margin-top: 20px;
+}
+
+.acciones a {
+    margin-right: 10px;
+    text-decoration: none;
+    padding: 8px 16px;
+    background: #2196f3;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.acciones a.limpiar {
+    background: #f44336;
+}
+
+.acciones a.finalizar {
+    background: #4caf50;
+}
+
+.btn-eliminar-item {
+    padding: 4px 10px;
+    background: #f44336;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85em;
+}
+
+.cupon-section {
+    background: #fff;
+    color: #333;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    max-width: 500px;
+}
+
+.cupon-section h3 {
+    margin: 0 0 10px;
+    color: #1565c0;
+    font-size: 1em;
+}
+
+.cupon-fila {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.cupon-fila input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.95em;
+    text-transform: uppercase;
+}
+
+.btn-aplicar-cupon {
+    padding: 8px 16px;
+    background: #7b1fa2;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.btn-quitar-cupon {
+    padding: 8px 12px;
+    background: #f44336;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.cupon-aplicado {
+    margin-top: 8px;
+    color: #2e7d32;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.cupon-error {
+    margin-top: 8px;
+    color: #c62828;
+    font-size: 0.9em;
+}
+
+.total-box {
+    background: #fff;
+    color: #333;
+    border-radius: 8px;
+    padding: 14px 20px;
+    margin-bottom: 16px;
+    max-width: 500px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
